@@ -13,16 +13,18 @@ because of which you will find things like
 + Unit Matrices of nxn are represented by a vector of n doubles.
 + so on and so forth
 
-LU Decomposition and solving linear equations:
+**LU Decomposition and solving linear equations:**  
 Given AX=B
-=> PAX = PB , P being [ Permutation Matrix ] (https://en.wikipedia.org/wiki/Permutation_matrix). Essentially, Permutation Matrix is square matrix where diaginal elements are 1 and rest are zero.
+=> PAX = PB , P being [ Permutation Matrix ] (https://en.wikipedia.org/wiki/Permutation_matrix).  
+             Essentially, Permutation Matrix is square matrix where diaginal elements are 1 and rest are zero.
+=> LUX = PB, where PA is decomposed into L( Lower)  and U( Upper ) halves    
+Let UX=Y,so solve for Y first    
+=> LY=PB    
+=> Y=INV(L)PB, INV being inverse of L.    
+solve UX=Y  
+X = INV(U)Y 
 
-/****
-	 * Ax=B PAx=PB LUx=PB Let Ux=Y So, LY=PB Solve for Y
-	 * 
-	 * 
-	 * then Ux=Y Solve for x
-	 * 
-
-
-
+**BlockCholesky decomposition**   
+Cholesky decomposition will decompose a singular correlation matrix into symmetric lower and upper halves
+This is a pre-requisite steps for simulating correlated random numbers. However, for large matrices, this tends to be extremely memory and compute intensive, therefore a divide and conquer algorithm is sought after as follows.
+ 
