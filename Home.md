@@ -2,7 +2,7 @@
 A multi-threaded API for 
 + Basic Matrix operations
 + LU Decomposition
-+ Solving AX=B, by linear decomposition, and the Gaussian Elimination
++ Solving AX=B, by LU decomposition, and the Gaussian Elimination, see below
 + BlockCholesky decomposition of large matrices
 
 One of the goals of the API is to be memory-efficient, and prevent creating extra memory for result objects.
