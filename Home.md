@@ -34,11 +34,13 @@ Partition the original correlation matrix A as follows, make sure A11 is a squar
 A11 |A12               
 A21 | A22          
 
-Lower decomposition L can be written as below, L11 , L22 being lower diagonal matrix themselves , and L12=0    
+Lower decomposition L can be written as below, L11 , L22 being lower diagonal matrix themselves , and L12=0  
+L=      
 L11| L12              
 L21| L22 
 
-Therefore upper decomposition TR(L) is(  ie transpose of the above lower diagonal matrix L ),        
+Therefore upper decomposition TR(L) is(  ie transpose of the above lower diagonal matrix L ),  
+TR(L) =           
 TR(L11) | TR(L21)               
 TR(L12) | TR(L22)   
 
