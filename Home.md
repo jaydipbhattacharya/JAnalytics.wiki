@@ -29,19 +29,19 @@ Cholesky decomposition will decompose a singular correlation matrix into symmetr
 This is a pre-requisite steps for simulating correlated random numbers. However, for large matrices, this tends to be extremely memory and compute intensive, therefore a divide and conquer algorithm is sought after as follows.
  
 Partition the original correlation matrix A as follows, make sure A11 is a square Matrix 
-A=  
+ 
 A11 |A12            
 \------------    
 A21 | A22          
 
 Lower decomposition can be written as     
 L11  | L12 = 0            
-\-----------------------    
+\----|-------------------    
 L21 | L22 
 
-Therefore upper decomposition is(  ie transpose of the above lower matrix )  , TR meaning transpose 
+Therefore upper decomposition is(  ie transpose of the above lower matrix )  , TR meaning transpose     
 TR(L11) | TR(L21)           
-\------------------------------        
+\-----------|-------------------        
 TR(L12)=0             | TR(L22)   
 
 Multiply lower and upper should give original matrix, therefore  ,      
