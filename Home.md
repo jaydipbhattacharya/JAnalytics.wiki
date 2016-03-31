@@ -28,3 +28,4 @@ X = INV(U)Y
 Cholesky decomposition will decompose a singular correlation matrix into symmetric lower and upper halves
 This is a pre-requisite steps for simulating correlated random numbers. However, for large matrices, this tends to be extremely memory and compute intensive, therefore a divide and conquer algorithm is sought after as follows.
  
+Partition the original correlation matrix A as follows 
