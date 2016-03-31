@@ -30,25 +30,27 @@ This is a pre-requisite steps for simulating correlated random numbers. However,
  
 Partition the original correlation matrix A as follows, make sure A11 is a square Matrix 
  
-A11 |A12            
-\------------    
+A11 |A12               
 A21 | A22          
 
-Lower decomposition can be written as     
-L11  | L12 = 0            
-\----|-------------------    
-L21 | L22 
+Lower decomposition can be written as , L11 , L22 are lower matrix, and L12=0    
+L11| L12              
+L21| L22 
 
 Therefore upper decomposition is(  ie transpose of the above lower matrix )  , TR meaning transpose     
-TR(L11) | TR(L21)           
-\-----------|-------------------        
-TR(L12)=0             | TR(L22)   
+TR(L11) | TR(L21)               
+TR(L12) | TR(L22)   
 
 Multiply lower and upper should give original matrix, therefore  ,      
-L11\*TR(L11) + 0\*0 = A11  => L11 = Blockcholesky( A11 ) , by definition   
-L11\*TR(L21) + 0\*TR(L22) = A12 => L21 = TR(A12\*INV(L11) )     
-L21\*TR(L21) + L22\*TR(L22) = A22 => L22\*TR(L22) = A22 - L21\*TR(L21) 
-So L22 is by definition BlockCholesky( A22 - L21\*TR(L21) )  
+L11\*TR(L11) + 0\*0 = A11    
+=> L11 = Blockcholesky( A11 ) , by definition   
+  
+L11\*TR(L21) + 0\*TR(L22) = A12   
+=> L21 = TR(A12\*INV(L11) )   
+    
+L21\*TR(L21) + L22\*TR(L22) = A22   
+=> L22\*TR(L22) = A22 - L21\*TR(L21)   
+So, L22 is by definition BlockCholesky( A22 - L21\*TR(L21) )  
 There lies the divide and conquer and the recursive blockchloesky.
 At some point when dimension of the matrix on which you invoke blockcholesky is manageable size,  
 then you invoke real cholesky there, and the recursion terminates  
