@@ -35,7 +35,7 @@ A11 |A12
 A21 | A22          
 
 Lower decomposition can be written as     
-L11    \| L12 = 0            
+L11  | L12 = 0            
 \-----------------------    
 L21 | L22 
 
