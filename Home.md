@@ -29,3 +29,26 @@ Cholesky decomposition will decompose a singular correlation matrix into symmetr
 This is a pre-requisite steps for simulating correlated random numbers. However, for large matrices, this tends to be extremely memory and compute intensive, therefore a divide and conquer algorithm is sought after as follows.
  
 Partition the original correlation matrix A as follows 
+A=  
+A11 |A12            
+\------------    
+A21 | A22          
+
+Lower decomposition can be written as     
+L11 |0            
+\------------    
+L21 | L22 
+
+Therefore upper decomposition is(  ie transpose of the above lower matrix )   
+TR(L11) | TR(L21)           
+\-------------------        
+0             | TR(L22)   
+
+Multiply lower and upper should give original matrix, therefore  ,      
+L11\*TR(L11) + 0\*0 = A11  => L11 = Blockcholesky( A11 ) , by definition   
+L11\*TR(L21) + 0\*TR(L22) = A12 => L21 = TR(A12\*INV(L11) )     
+L21\*TR(L21) + L22\*TR(L22) = A22 => L22\*TR(L22) = A22 - L21\*TR(L21) 
+So L22 is by definition BlockCholesky( A22 - L21\*TR(L21) )  
+There lies the divide and conquer and the recursive blockchloesky.
+At some point when dimension of the matrix on which you invoke blockcholesky is manageable size,  
+then you invoke real cholesky there, and the recusrsion terminates   
