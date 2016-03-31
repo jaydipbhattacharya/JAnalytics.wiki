@@ -39,7 +39,7 @@ L11 | L12 = 0
 \-----------------------    
 L21 | L22 
 
-Therefore upper decomposition is(  ie transpose of the above lower matrix )   
+Therefore upper decomposition is(  ie transpose of the above lower matrix )  , TR meaning transpose 
 TR(L11) | TR(L21)           
 \------------------------------        
 TR(L12)=0             | TR(L22)   
