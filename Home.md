@@ -28,20 +28,21 @@ X = INV(U)Y
 Cholesky decomposition will decompose a singular correlation matrix into symmetric lower and upper halves
 This is a pre-requisite steps for simulating correlated random numbers. However, for large matrices, this tends to be extremely memory and compute intensive, therefore a divide and conquer algorithm is sought after as follows.
  
+BlockCholesky algorithm works as follows:
 Partition the original correlation matrix A as follows, make sure A11 is a square Matrix 
  
 A11 |A12               
 A21 | A22          
 
-Lower decomposition can be written as , L11 , L22 are lower matrix, and L12=0    
+Lower decomposition L can be written as below, L11 , L22 being lower diagonal matrix themselves , and L12=0    
 L11| L12              
 L21| L22 
 
-Therefore upper decomposition is(  ie transpose of the above lower matrix )  , TR meaning transpose     
+Therefore upper decomposition TR(L) is(  ie transpose of the above lower diagonal matrix L ),        
 TR(L11) | TR(L21)               
 TR(L12) | TR(L22)   
 
-Multiply lower and upper should give original matrix, therefore  ,      
+A=L\*TR(L), therefore  ,      
 L11\*TR(L11) + 0\*0 = A11    
 => L11 = Blockcholesky( A11 ) , by definition   
   
