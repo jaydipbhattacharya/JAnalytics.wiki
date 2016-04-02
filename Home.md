@@ -3,7 +3,7 @@ A multi-threaded API for
 + Basic Matrix operations
 + LU Decomposition
 + Solving AX=B, by LU decomposition, and the Gaussian Elimination, see below
-+ BlockCholesky decomposition of large matrices  
++ BlockCholesky : cholesky decomposition of large matrices  
 
 ****Why yet another matrix math library ?  ****
 * This is more of a learning to tool to understand basic concepts
@@ -17,6 +17,7 @@ because of which you will find things like
 + Correlation matrix stores only lower half.
 + Unit Matrices of nxn are represented by a vector of n doubles.
 + so on and so forth
++ recursive decomposition of blockchloesky does not create new matrices, it disssects into the original matrix recursively
 
 **LU Decomposition and solving linear equations:**  
 Given AX=B
