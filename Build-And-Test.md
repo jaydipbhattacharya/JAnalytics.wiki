@@ -8,11 +8,11 @@ JAnalytics
 ---- Task  
 
 ****Brief description of source  organization ****    
-Matrices : All the basic matrix classes, subclassed from JMatrixAbstract
-Task:    
-ThreadableTask : manages invocation of lowest unit tasks for work that can be multithreaded( eg matrix multiplication )   
-Other java classes : defines what lowest level unit task needs to do.
- 
+* Matrices : All the basic matrix classes, subclassed from JMatrixAbstract   
+* Task:    
+** ThreadableTask : manages invocation of lowest unit tasks for work that can be multithreaded( eg matrix multiplication )   
+** Other java classes : defines what lowest level unit task needs to do.  
+* algos:  Actual implentation of Solver,BlockChloesky, LUDecomp  
 
 ****Tests -- all under tests directory****
 
