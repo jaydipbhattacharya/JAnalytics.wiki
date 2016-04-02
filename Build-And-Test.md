@@ -25,6 +25,8 @@ For lowerDiagonal( and upper diagonal ) more efficient algorithm is used
 For regular square matrix it needs find a solution to an equation  
 AX=I  , I being identity matrix. This is done using LU decomposition followed by Gaussian Elimination  
 
-4) BlockCholeskyTest: Recursively breaks up a large correlation matrix , eventually applies cholesky alogorithm to the submatrix which does not need to broken up anymore. 
+4) BlockCholeskyTest: Recursively breaks up a large correlation matrix , eventually applies cholesky alogorithm to the submatrix which does not need to broken up anymore.  
+
+[ Home |[Home]] 
 
 
