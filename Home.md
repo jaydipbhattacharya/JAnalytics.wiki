@@ -1,5 +1,5 @@
 ## Welcome to the JAnalytics wiki!
-A multi-threaded API for 
+**** A multi-threaded API for ****
 + Basic Matrix operations
 + LU Decomposition
 + Solving AX=B, by LU decomposition, and the Gaussian Elimination, see below
