@@ -20,5 +20,5 @@ because of which you will find things like
 + recursive decomposition of blockchloesky does not create new matrices, it disssects into the original matrix recursively
 + so on
 
-[[ Functional Details|Functional Details]]
+[[ Functional Details|Functional Details]]   
 [[ Build And Test|Build And Test]]
