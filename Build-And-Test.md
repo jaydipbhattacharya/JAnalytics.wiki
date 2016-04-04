@@ -14,8 +14,8 @@ JAnalytics
 ** Other java classes : defines what lowest level unit task needs to do.  
 * algos:  Actual implentation of Solver,BlockChloesky, LUDecomp  
 
-****Tests -- all under tests directory****
-
+****Tests -- all under tests directory****    
+make sure to put at least 1024M here : -Xmx1024m -Xms1024m  
 1) LUTest : Tests LU decomposition. Since LU decomposition puts result in the same coeff matrix( for saving memory ), in case you need to verify the results of LU decomp, save the original matrix.  After decomposition is done LUDecomp object.getLowerDecomposed() and lu.getUpperDecomposed() gives the decomposed matrices. 
 
 2) SolverTest: Solves AX=B, using LU decomposition & Gaussian Elimination , and tests the solution. This test program is self explanatory.
