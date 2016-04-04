@@ -41,4 +41,6 @@ L21\*TR(L21) + L22\*TR(L22) = A22
 So, L22 is by definition BlockCholesky( A22 - L21\*TR(L21) )  
 There lies the divide and conquer and the recursive blockchloesky.
 At some point when dimension of the matrix on which you invoke blockcholesky is manageable size,  
-then you invoke real cholesky there, and the recursion terminates  
+then you invoke real cholesky there, and the recursion terminates    
+
+[[ Home|Home]]
