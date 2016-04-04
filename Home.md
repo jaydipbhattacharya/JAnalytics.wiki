@@ -16,8 +16,9 @@ because of which you will find things like
 + Transpose is only a view to original matrix
 + Correlation matrix stores only lower half.
 + Unit Matrices of nxn are represented by a vector of n doubles.
-+ so on and so forth
++ Lower diagonal/Upperdiaginal uses a triangle as storage.
 + recursive decomposition of blockchloesky does not create new matrices, it disssects into the original matrix recursively
++ so on
 
 **LU Decomposition and solving linear equations:**  
 Given AX=B
